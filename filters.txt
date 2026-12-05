@@ -1,2 +1,61 @@
 pornavhd.com,playerrecord.cfd##div[style*="z-index"]:is([style*="position: absolute"], [style*="position: fixed"])
 playerrecord.cfd##a[target="_blank"]
+
+! ===== sbxh9.com (뉴토끼) 불법 도박 광고 차단 — 2026-12-05 =====
+! ───────── 1. 배너 영역 (헤더 28개 / 상세·뷰어 2개씩) ─────────
+sbxh9.com##section[data-br]
+sbxh9.com##section[data-brs]
+sbxh9.com##button[data-banner-link]
+sbxh9.com##button[data-banner-id]
+sbxh9.com##[data-banner-controller]
+! "광고문의 텔레그램" 버튼
+sbxh9.com##button[data-bp]
+
+! ───────── 2. 진입 팝업 (역식자 모집 등, 오늘 그만보기 창) ─────────
+sbxh9.com##div[data-pm-ov]
+sbxh9.com##div[data-pm-m]
+sbxh9.com#$#body { overflow: auto !important; }
+
+! ───────── 3. 메뉴 내 외부 홍보 링크 ─────────
+sbxh9.com##.nav-dropdown--recommended-sites
+sbxh9.com##a[href*="yadongkorea"]
+sbxh9.com##a[href*="tvwiki"]
+sbxh9.com##a[href^="https://t.me/"]
+
+! ───────── 4. 범용 규칙 (도메인 바뀌어도 동작, 구조가 같은 미러 대응) ─────────
+##section[data-br][data-brs]
+##button[data-banner-link][data-banner-id]
+##div[data-pm-ov][role="dialog"]
+
+! ───────── 5. 트래커 ─────────
+||whoas.xyz^$third-party
+||googletagmanager.com/gtag/js$domain=sbxh9.com
+
+! ───────── 6. 배너 링크 도박 사이트 (실수로 클릭해도 차단) ─────────
+||angelbet.vip^$document
+||ez10x.com^$document
+||dino-888.com^$document
+||euro88dr.com^$document
+||ptt-111.com^$document
+||hb-mb.com^$document
+||lucifer.bet^$document
+||gd330904.com^$document
+||cba-111.com^$document
+||bitflex.live^$document
+||smtb-0042.com^$document
+||zz-gu.com^$document
+||ggr-7384.com^$document
+||danf-0010.com^$document
+||ht7824.com^$document
+||shobu.casino^$document
+||cd-a913.com^$document
+||cha-714.com^$document
+||tg-dd.com^$document
+||dm-oo.com^$document
+||bit365.lol^$document
+||dgg-0092.com^$document
+||lg-oo.com^$document
+||ess-1313.com^$document
+||tokki.casino^$document
+||zxc.bet^$document
+||zr329.com^$document
