@@ -55,15 +55,6 @@ sbxh9.com##a[href^="https://t.me/"]
 ! Title: pornavhd.com 팝업/리디렉션 광고 차단
 ! Description: 영상 재생 시 새 탭으로 열리는 팝언더(smartpop, ExoClick) 및 광고 차단
 ! Version: 2026.12.11.3
-! ===== 광고 스크립트/트래킹 차단 =====
-||tscprts.com^$third-party
-||magsrv.com^$third-party
-||orbsrv.com^$third-party
-||nettrck.store^$third-party
-||go.stripchat.io^$third-party
-||greentrafsa.com^$third-party,domain=pornavhd.com
-||whitetrafsa.com^$third-party,domain=pornavhd.com
-||topcams.tv^$third-party,domain=pornavhd.com
 ! ===== 새 탭 광고 차단 =====
 ||tscprts.com^$popup
 ||magsrv.com^$popup
