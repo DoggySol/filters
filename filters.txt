@@ -51,17 +51,18 @@ sbxh9.com##a[href^="https://t.me/"]
 ||tokki.casino^$document
 ||zxc.bet^$document
 ||zr329.com^$document
-! Title: pornavhd.com 팝업/리디렉션 광고 차단
+
+! Title: pornavhd.com 팝업/리디렉션 광고 차단 (재생 문제 수정판)
 ! Description: 영상 재생 시 새 탭으로 열리는 팝언더(smartpop, ExoClick) 및 광고 차단
-! Version: 2026.12.11
+! Version: 2026.12.11.2
+! Expires: 7 days
+
 ! ===== 1. 팝언더 스크립트 차단 (새 탭 광고의 주 원인) =====
-! Stripchat smartpop 팝언더 스크립트 (첫 클릭 시 새 탭 열기)
 ||tscprts.com^$third-party
-! ExoClick 광고 로더 (팝언더 포함)
 ||magsrv.com^$third-party
 ||orbsrv.com^$third-party
-! 트래킹/리디렉트 광고 iframe
 ||nettrck.store^$third-party
+
 ! ===== 2. 새 탭으로 열리는 광고 페이지 자체 차단 =====
 ||tscprts.com^$popup
 ||greentrafsa.com^$popup
@@ -71,22 +72,30 @@ sbxh9.com##a[href^="https://t.me/"]
 ||magsrv.com^$popup
 ||orbsrv.com^$popup
 ||nettrck.store^$popup
-! pornavhd.com 및 플레이어에서 열리는 모든 외부 팝업 차단
-|http*$popup,domain=pornavhd.com|playerrecord.cfd|streamorigin.cc
+! 사이트/플레이어에서 외부 사이트로 열리는 팝업 차단 (자기 도메인 이동은 허용)
+|http*$popup,third-party,domain=pornavhd.com|playerrecord.cfd|streamorigin.cc
+
 ! ===== 3. 캠 광고 위젯/슬라이더 =====
 ||greentrafsa.com^$third-party,domain=pornavhd.com
 ||whitetrafsa.com^$third-party,domain=pornavhd.com
 ||topcams.tv^$third-party,domain=pornavhd.com
 ||go.stripchat.io^$third-party
-! ===== 4. window.open / 클릭 가로채기 무력화 (스크립틀릿) =====
-pornavhd.com#%#//scriptlet('prevent-window-open')
-playerrecord.cfd,streamorigin.cc#%#//scriptlet('prevent-window-open')
-pornavhd.com#%#//scriptlet('abort-on-property-read', 'AdProvider')
-pornavhd.com#%#//scriptlet('set-constant', 'popunder', 'undefined')
+
+! ===== 4. window.open 무력화 =====
+pornavhd.com,playerrecord.cfd,streamorigin.cc#%#//scriptlet('prevent-window-open')
+! [삭제] abort-on-property-read AdProvider
+!   -> AdProvider 를 읽는 순간 스크립트 전체가 중단됨. 같은 <script> 안에
+!      플레이어 초기화 코드가 있으면 플레이어가 아예 안 뜸. (magsrv 차단으로 이미 무의미)
+! [삭제] set-constant popunder undefined -> prevent-window-open 으로 충분
+
 ! ===== 5. 남는 광고 영역 숨기기 =====
 pornavhd.com##ins[data-zoneid]
-pornavhd.com##iframe[data-link]
+! [삭제] iframe[data-link]
+!   -> 영상 플레이어 iframe(playerrecord.cfd 등)도 data-link 로 지연 로딩되므로
+!      플레이어 자체가 숨겨짐. 광고 iframe 만 골라서 숨김.
 pornavhd.com##iframe[src*="trafsa.com"]
+pornavhd.com##iframe[src*="nettrck.store"]
+pornavhd.com##iframe[src*="magsrv.com"]
 pornavhd.com##a[href*="trafsa.com"]
 pornavhd.com##.happy-under-player
 pornavhd.com##.under-player-desktop
