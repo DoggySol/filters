@@ -57,9 +57,17 @@ sbxh9.com##a[href^="https://t.me/"]
 ! Version: 2026.12.11.2
 ! Expires: 7 days
 
+! ===== 0. 영상 재생 허용 (다른 필터가 막아도 우선 허용) =====
+! 영상 스트림 서버 (o10.so279tk.cc/.../master.m3u8 가 차단되어 재생 실패했음)
+@@||so279tk.cc^$important
+! 서버 도메인이 바뀌어도 플레이어가 부르는 HLS 재생목록/조각은 허용
+@@/master.m3u8$important,domain=embedorigin.cc|playerrecord.cfd|streamorigin.cc
+@@/index*.m3u8$important,domain=embedorigin.cc|playerrecord.cfd|streamorigin.cc
+@@||embedorigin.cc^$important
+
 ! ===== 1. 팝언더 스크립트 차단 (새 탭 광고의 주 원인) =====
 ||tscprts.com^$third-party
-!||magsrv.com^$third-party
+||magsrv.com^$third-party
 ||orbsrv.com^$third-party
 ||nettrck.store^$third-party
 
@@ -72,8 +80,10 @@ sbxh9.com##a[href^="https://t.me/"]
 ||magsrv.com^$popup
 ||orbsrv.com^$popup
 ||nettrck.store^$popup
-! 사이트/플레이어에서 외부 사이트로 열리는 팝업 차단 (자기 도메인 이동은 허용)
-|http*$popup,third-party,domain=pornavhd.com|playerrecord.cfd|streamorigin.cc
+! [삭제] |http*$popup,domain=pornavhd.com|playerrecord.cfd|streamorigin.cc
+!   -> 안드로이드 AdGuard는 팝업을 정확히 구분하지 못해서, 플레이어(video.playerrecord.cfd)가
+!      불러오는 영상 재생목록(master.m3u8)까지 "팝업"으로 보고 차단함 = 재생 실패의 원인.
+!      새 탭 광고는 위의 광고 도메인별 $popup 규칙과 아래 prevent-window-open 으로 막음.
 
 ! ===== 3. 캠 광고 위젯/슬라이더 =====
 ||greentrafsa.com^$third-party,domain=pornavhd.com
@@ -82,7 +92,7 @@ sbxh9.com##a[href^="https://t.me/"]
 ||go.stripchat.io^$third-party
 
 ! ===== 4. window.open 무력화 =====
-pornavhd.com,playerrecord.cfd,streamorigin.cc#%#//scriptlet('prevent-window-open')
+pornavhd.com,playerrecord.cfd,streamorigin.cc,embedorigin.cc#%#//scriptlet('prevent-window-open')
 ! [삭제] abort-on-property-read AdProvider
 !   -> AdProvider 를 읽는 순간 스크립트 전체가 중단됨. 같은 <script> 안에
 !      플레이어 초기화 코드가 있으면 플레이어가 아예 안 뜸. (magsrv 차단으로 이미 무의미)
