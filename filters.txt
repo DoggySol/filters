@@ -59,7 +59,7 @@ sbxh9.com##a[href^="https://t.me/"]
 
 ! ===== 1. 팝언더 스크립트 차단 (새 탭 광고의 주 원인) =====
 ||tscprts.com^$third-party
-||magsrv.com^$third-party
+!||magsrv.com^$third-party
 ||orbsrv.com^$third-party
 ||nettrck.store^$third-party
 
