@@ -73,8 +73,20 @@ sbxh9.com##a[href^="https://t.me/"]
 ||nettrck.store^$popup
 ! pornavhd.com 및 플레이어에서 열리는 모든 외부 팝업 차단
 |http*$popup,domain=pornavhd.com|playerrecord.cfd|streamorigin.cc
+! ===== 3. 캠 광고 위젯/슬라이더 =====
+||greentrafsa.com^$third-party,domain=pornavhd.com
+||whitetrafsa.com^$third-party,domain=pornavhd.com
+||topcams.tv^$third-party,domain=pornavhd.com
+||go.stripchat.io^$third-party
 ! ===== 4. window.open / 클릭 가로채기 무력화 (스크립틀릿) =====
 pornavhd.com#%#//scriptlet('prevent-window-open')
 playerrecord.cfd,streamorigin.cc#%#//scriptlet('prevent-window-open')
 pornavhd.com#%#//scriptlet('abort-on-property-read', 'AdProvider')
 pornavhd.com#%#//scriptlet('set-constant', 'popunder', 'undefined')
+! ===== 5. 남는 광고 영역 숨기기 =====
+pornavhd.com##ins[data-zoneid]
+pornavhd.com##iframe[data-link]
+pornavhd.com##iframe[src*="trafsa.com"]
+pornavhd.com##a[href*="trafsa.com"]
+pornavhd.com##.happy-under-player
+pornavhd.com##.under-player-desktop
