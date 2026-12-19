@@ -10,7 +10,6 @@ pornavhd.com,playerrecord.cfd,streamorigin.cc,embedorigin.cc#%#//scriptlet('prev
 ##div.ohli-banner
 ##div.ads-warp-top
 ##div.banner-warp
-##div.mobile-banner
 ###fbpopOv
 ##div[data-banner-area="main"]
 ##div[data-banner-area="side"]
