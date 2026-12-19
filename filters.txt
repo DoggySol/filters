@@ -21,6 +21,7 @@ pornavhd.com,playerrecord.cfd,streamorigin.cc,embedorigin.cc#%#//scriptlet('prev
 ##section[data-br][data-brs]
 ##button[data-banner-link][data-banner-id]
 ##div[data-pm-ov][role="dialog"
+###app > div.oh-shell > div:nth-of-type(1)
 
 ||whoas.xyz^$third-party
 ||googletagmanager.com/gtag/js$domain=sbxh9.com
