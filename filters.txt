@@ -39,3 +39,14 @@
 ||stripchat.io^$popup
 ||topcams.tv^$popup
 pornavhd.com,playerrecord.cfd,streamorigin.cc,embedorigin.cc#%#//scriptlet('prevent-window-open')
+
+
+! === Cosmetic Rules (배너·플로팅 요소 숨김) ===
+t12.tvnjoy.com##div.head.flex
+x02.koyadong.net##div.grid-banner-card
+dogjoa100.net##div.ad-zone
+
+! === Network Rules (광고 서버 요청 차단) ===
+||a.magsrv.com^$domain=x02.koyadong.net
+||a.magsrv.com^$domain=dogjoa100.net
+||a.magsrv.com^$domain=kr.javharu.com
