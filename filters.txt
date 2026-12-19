@@ -39,21 +39,3 @@
 ||stripchat.io^$popup
 ||topcams.tv^$popup
 pornavhd.com,playerrecord.cfd,streamorigin.cc,embedorigin.cc#%#//scriptlet('prevent-window-open')
-
-! === Cosmetic Rules (배너·플로팅 요소 숨김) ===
-##div.banner-container
-##div.tvn-topbanner
-##div.search-drawer
-###age-gate
-##div.at-title
-##div.ad-zone
-###sidebar-box
-##div.ads-warp
-##div.ohli-banner
-##div.ads-warp-top
-##div.banner-warp
-##div.mobile-banner
-###fbpopOv
-
-! === Network Rules (광고 서버 요청 차단) ===
-||a.magsrv.com^
