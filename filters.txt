@@ -41,15 +41,12 @@
 pornavhd.com,playerrecord.cfd,streamorigin.cc,embedorigin.cc#%#//scriptlet('prevent-window-open')
 
 
-! === Cosmetic Rules (배너·플로팅 요소 숨김) ===
-m15.moviekor.com##div.banner-container
-s1.spokor.com##div[data-banner-area="main"]
-s1.spokor.com##div[data-banner-area="side"]
-x02.koyadong.net##div.grid-banner-card
-x02.koyadong.net##div.nav-ad-strip
-x02.koyadong.net##div.ad-slot.ad-active
-kr.javharu.com###age-gate
+! === Network Rules (모든 사이트에서 해당 광고 서버 차단) ===
+||a.magsrv.com^
 
-! === Network Rules (광고 서버 요청 차단) ===
-||a.magsrv.com^$domain=x02.koyadong.net
-||a.magsrv.com^$domain=kr.javharu.com
+! === Cosmetic Rules (광고 특화 선택자 — 모든 사이트 전역 적용) ===
+##div[data-banner-area="main"]
+##div[data-banner-area="side"]
+##div.grid-banner-card
+##div.nav-ad-strip
+##div.ad-slot.ad-active
