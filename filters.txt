@@ -1,16 +1,3 @@
-sbxh9.com##section[data-br]
-sbxh9.com##section[data-brs]
-sbxh9.com##button[data-banner-link]
-sbxh9.com##button[data-banner-id]
-sbxh9.com##[data-banner-controller]
-sbxh9.com##button[data-bp]
-sbxh9.com##div[data-pm-ov]
-sbxh9.com##div[data-pm-m]
-sbxh9.com#$#body { overflow: auto !important; }
-sbxh9.com##.nav-dropdown--recommended-sites
-sbxh9.com##a[href*="yadongkorea"]
-sbxh9.com##a[href*="tvwiki"]
-sbxh9.com##a[href^="https://t.me/"]
 ##section[data-br][data-brs]
 ##button[data-banner-link][data-banner-id]
 ##div[data-pm-ov][role="dialog"]
