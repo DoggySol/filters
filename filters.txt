@@ -42,11 +42,14 @@ pornavhd.com,playerrecord.cfd,streamorigin.cc,embedorigin.cc#%#//scriptlet('prev
 
 
 ! === Cosmetic Rules (배너·플로팅 요소 숨김) ===
-t12.tvnjoy.com##div.head.flex
+m15.moviekor.com##div.banner-container
+s1.spokor.com##div[data-banner-area="main"]
+s1.spokor.com##div[data-banner-area="side"]
 x02.koyadong.net##div.grid-banner-card
-dogjoa100.net##div.ad-zone
+x02.koyadong.net##div.nav-ad-strip
+x02.koyadong.net##div.ad-slot.ad-active
+kr.javharu.com###age-gate
 
 ! === Network Rules (광고 서버 요청 차단) ===
 ||a.magsrv.com^$domain=x02.koyadong.net
-||a.magsrv.com^$domain=dogjoa100.net
 ||a.magsrv.com^$domain=kr.javharu.com
