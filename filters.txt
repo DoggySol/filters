@@ -21,7 +21,6 @@ pornavhd.com,playerrecord.cfd,streamorigin.cc,embedorigin.cc#%#//scriptlet('prev
 ##section[data-br][data-brs]
 ##button[data-banner-link][data-banner-id]
 ##div[data-pm-ov][role="dialog"
-###app > div.oh-shell > div:nth-of-type(1)
 
 ||whoas.xyz^$third-party
 ||googletagmanager.com/gtag/js$domain=sbxh9.com
@@ -61,4 +60,8 @@ pornavhd.com,playerrecord.cfd,streamorigin.cc,embedorigin.cc#%#//scriptlet('prev
 ||stripchat.io^$popup
 ||topcams.tv^$popup
 ||a.magsrv.com^
+
+
+ohli24.*###app > div.oh-shell > div:nth-of-type(1)
 ||stats.g.doubleclick.net^
+
