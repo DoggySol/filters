@@ -61,3 +61,6 @@ ohli24.*###app > div.oh-shell > div:nth-of-type(1)
 ||stripchat.io^$popup
 ||topcams.tv^$popup
 ||a.magsrv.com^
+||tvwiki*.site/data/banner/$image
+
+[$domain=/^tvwiki\d+\.site$/]##ul:has(> li > a img[src*="/data/banner/"])
