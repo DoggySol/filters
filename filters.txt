@@ -1,8 +1,8 @@
 pornavhd.com,playerrecord.cfd,streamorigin.cc,embedorigin.cc#%#//scriptlet('prevent-window-open')
 ohli24.*###app > div.oh-shell > div:nth-of-type(1)
-tvwiki26.site##div:has(#dnsguide-dismiss):matches-css(position: fixed)
-tvwiki26.site##input#dnsguide-dismiss
-tvwiki26.site##a[href="https://t.me/tvwiki_ott"]:has-text
+tvwiki*.site##div:has(#dnsguide-dismiss):matches-css(position: fixed)
+tvwiki*.site##input#dnsguide-dismiss
+tvwiki*.site##a[href="https://t.me/tvwiki_ott"]:has-text
 
 ##div.banner-container
 ##div.tvn-topbanner
@@ -65,6 +65,6 @@ tvwiki26.site##a[href="https://t.me/tvwiki_ott"]:has-text
 ||topcams.tv^$popup
 ||a.magsrv.com^
 ||tvwiki*.site/data/banner/$image
-||tvwiki26.site^$popup
+||tvwiki*.site^$popup
 
 [$domain=/^tvwiki\d+\.site$/]##ul:has(> li > a img[src*="/data/banner/"])
